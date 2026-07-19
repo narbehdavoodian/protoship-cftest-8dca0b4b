@@ -48,4 +48,4 @@ const server = http.createServer((req, res) => {
   res.end(body);
 });
 
-server.listen(3000, () => console.log('Listening on :3000'));
+server.listen(80, () => console.log('Listening on :80'));
